@@ -1,0 +1,31 @@
+[
+  {
+    "table": "C",
+    "no": "TEST/C/NBP/0000",
+    "tradingDate": "TEST",
+    "effectiveDate": "TEST",
+    "_comment": "TEST DATA ONLY - illustrative values, not real NBP rates. effectiveDate is replaced by today's date when loaded.",
+    "rates": [
+      {
+        "currency": "dolar amerykański",
+        "code": "USD",
+        "bid": 3.612,
+        "ask": 3.685
+      },
+      { "currency": "euro", "code": "EUR", "bid": 4.2, "ask": 4.285 },
+      {
+        "currency": "funt szterling",
+        "code": "GBP",
+        "bid": 4.81,
+        "ask": 4.907
+      },
+      {
+        "currency": "frank szwajcarski",
+        "code": "CHF",
+        "bid": 4.52,
+        "ask": 4.612
+      },
+      { "currency": "korona czeska", "code": "CZK", "bid": 0.17, "ask": 0.1735 }
+    ]
+  }
+]
